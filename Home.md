@@ -1,6 +1,9 @@
 # About this project
 This is a simple C# program that downloads a wiki from GitHub, converts it to a merged Html and generates a PDF file with all the content of the wiki. I wrote it because I found no satisfactory way to create a single PDF in one step.
 
+## Installation
+No installation is required. Just download the last release from [here](https://github.com/borjafdezgauna/GitHubWikiToPDF/releases/latest).
+
 ## Usage
 The program can be used in two different modes:
 
