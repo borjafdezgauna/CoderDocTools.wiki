@@ -8,15 +8,15 @@ No installation is required. Just download the last release from [here](https://
 The program can be used in two different modes:
 
 ### Convert a Wiki hosted in GitHub to a PDF file
-`GitHubWikiToPDF -user=<github-user> -project=<github-project> -css=<css-file> -output-file=<output-file (.pdf)>`
+`GitHubWikiToPDF.exe -user=<github-user> -project=<github-project> -css=<css-file> -output-file=<output-file (.pdf)>`
 
-Example: `GitHubWikiToPDF -user=simionsoft -project=SimionZoo -output-file=SimionZoo.pdf -css=style.css`;
+Example: `GitHubWikiToPDF.exe -user=simionsoft -project=SimionZoo -output-file=SimionZoo.pdf -css=style.css`;
 This downloads the wiki from https://github.com/simionsoft/SimionZoo and converts it to SimionZoo.pdf using style-sheet `style.css`
 
 ### Convert a locak markdown file to a PDF file
-`GitHubWikiToPDF -input-file=<input-file (.md)]> -css=<css-file> -output-file=<output-file (.pdf)>`
+`GitHubWikiToPDF.exe -input-file=<input-file (.md)]> -css=<css-file> -output-file=<output-file (.pdf)>`
 
-For example: `GitHubWikiToPDF -input-file=mylocalfile.md -output-file=documentation.pdf -css=style.css`
+For example: `GitHubWikiToPDF.exe -input-file=mylocalfile.md -output-file=documentation.pdf -css=style.css`
 This converts `mylocalfile.md` to ´documentation.pdf´ using style-sheet `style.css`
 
 ## Dependencies
