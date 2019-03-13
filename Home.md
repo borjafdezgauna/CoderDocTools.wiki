@@ -1,3 +1,5 @@
+> This project currently uses IronPDF, which only works for free during development. That means that it will not work unless you are using Visual Studio
+
 # About this project
 This is a simple C# program that downloads a wiki from GitHub, converts it to a merged Html and generates a PDF file with all the content of the wiki. I wrote it because I found no satisfactory way to create a single PDF in one step.
 
