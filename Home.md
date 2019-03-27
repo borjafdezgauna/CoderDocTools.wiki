@@ -1,5 +1,5 @@
 # About this project
-This is a simple C# program that downloads a wiki from GitHub and converts it to a PDF file with all the content of the wiki. I wrote it because I found no satisfactory way to create a single PDF in one step.
+This is a simple C# program that downloads a wiki from GitHub and converts it to a PDF file with all the content of the wiki. I wrote it because I found no satisfactory way to download/convert referenced pages and create a single PDF in one single step. This tool does.
 
 ## Samples
 - [simionsoft/SimionZoo -> SimionZoo.pdf](https://mega.nz/#!GrwUwICI!kMO8tzDxQ78sqkzDleHOrBoe-J6yVXxgcMwMN8Tx0os)
