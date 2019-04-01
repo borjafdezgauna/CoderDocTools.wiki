@@ -1,5 +1,5 @@
 # About this project
-This project features some tools to document code in an easy way:
+This project features some tools I wrote to make documenting code a bit easier:
 
 - AddLicense: prepends source code (C# and C++) with the licensing text read from a text file.
 - Documenter: parses triple-slash comments from source code (C# and C++) and creates a markdown wiki with the documentation.
