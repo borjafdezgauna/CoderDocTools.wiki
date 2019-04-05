@@ -23,16 +23,16 @@ No installation is required. Just download the latest release from [here](https:
 
 ### MarkdownToPDF
 #### Convert a Wiki hosted in GitHub to a PDF file
-`MarkdownToPDF.exe -user=<github-user> -project=<github-project> -output-file=<output-file (.pdf)>`
+`MarkdownToPDF.exe user=<github-user> project=<github-project> output-file=<output-file (.pdf)>`
 
-Example: `MarkdownToPDF.exe -user=simionsoft -project=SimionZoo -output-file=SimionZoo.pdf -css=style.css`;
-This downloads the wiki from https://github.com/simionsoft/SimionZoo and converts it to SimionZoo.pdf using style-sheet `style.css`
+Example: `MarkdownToPDF.exe user=simionsoft project=SimionZoo output-file=SimionZoo.pdf`;
+This downloads the wiki from https://github.com/simionsoft/SimionZoo and converts it to SimionZoo.pdf.
 
 #### Convert a locak markdown file to a PDF file
-`MarkdownToPDF.exe -input-file=<input-file (.md)]> -css=<css-file> -output-file=<output-file (.pdf)>`
+`MarkdownToPDF.exe input-file=<input-file (.md)]> output-file=<output-file (.pdf)>`
 
-For example: `MarkdownToPDF.exe -input-file=mylocalfile.md -output-file=documentation.pdf
-This converts `mylocalfile.md` to ´documentation.pdf´
+For example: `MarkdownToPDF.exe input-file=mylocalfile.md output-file=documentation.pdf
+This converts `mylocalfile.md` and linked markdown documents to ´documentation.pdf´
 
 ## Dependencies
 When compiling, the only dependence is *PdfSharp* and *MigraDoc* which are downloaded automatically by Visual Studio using NuGet.
